@@ -1,0 +1,50 @@
+{
+  "status": "PASS",
+  "n_computed_modules": 14,
+  "n_not_applicable_modules": 8,
+  "independent_method": "Population covariance of centered baseline standardized outputs, explicit double-sum generalized projection, direct sum of squared differences.",
+  "checks": [
+    {
+      "scenario": "Malaria",
+      "max_independent_recalculation_abs_error": 9.547918011776346e-14,
+      "max_source_control_abs_error": 5.340172748447003e-14,
+      "model_and_source_hashes_unchanged": true,
+      "important_indices_partition_verified": true
+    },
+    {
+      "scenario": "Junction",
+      "max_independent_recalculation_abs_error": 5.828670879282072e-14,
+      "max_source_control_abs_error": 1.5543122344752192e-15,
+      "model_and_source_hashes_unchanged": true,
+      "important_indices_partition_verified": true
+    },
+    {
+      "scenario": "Reactor",
+      "max_independent_recalculation_abs_error": 2.2426505097428162e-14,
+      "max_source_control_abs_error": 6.328271240363392e-15,
+      "model_and_source_hashes_unchanged": true,
+      "important_indices_partition_verified": true
+    },
+    {
+      "scenario": "Aircraft",
+      "max_independent_recalculation_abs_error": 5.362377208939506e-14,
+      "max_source_control_abs_error": 5.88418203051333e-15,
+      "model_and_source_hashes_unchanged": true,
+      "important_indices_partition_verified": true
+    },
+    {
+      "scenario": "Corridor",
+      "max_independent_recalculation_abs_error": 7.4495964952348e-14,
+      "max_source_control_abs_error": 8.992806499463768e-15,
+      "model_and_source_hashes_unchanged": true,
+      "important_indices_partition_verified": true
+    },
+    {
+      "scenario": "WFG3",
+      "max_independent_recalculation_abs_error": 9.581224702515101e-14,
+      "max_source_control_abs_error": 4.1300296516055823e-14,
+      "model_and_source_hashes_unchanged": true,
+      "important_indices_partition_verified": true
+    }
+  ]
+}

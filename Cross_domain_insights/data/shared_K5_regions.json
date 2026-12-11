@@ -1,0 +1,1642 @@
+{
+  "version": "shared_regions_v001",
+  "K_requested": 5,
+  "seed": 42,
+  "n_init": 20,
+  "backend": "Python",
+  "sklearn": "0.24.2",
+  "objective_scaling": "Per-scenario min/max over full-dimensional MOBO and NSGA only; common for both algorithms and all runs",
+  "fit_weights": "Equal algorithms (1/2); equal runs within algorithm; equal PS rows within run. No deduplication.",
+  "partition": "Single weighted KMeans fitted per scenario; all rows assigned once to nearest shared centroid",
+  "region_order": "Lexicographic order of normalized centroids; descriptive IDs, not quality ranks",
+  "variable_scaling": "Original prescribed decision-variable domains; unchanged from radar_v001.json",
+  "difference_from_original_cNDI": "Common pooled partition replaces separate within-run KMeans; exploratory display, not a replot/recomputation of original cNDI",
+  "scenarios": {
+    "Malaria": {
+      "dimension": 23,
+      "important_variables": [
+        4,
+        9,
+        12,
+        15,
+        20
+      ],
+      "K": 5,
+      "objective_lower": [
+        1457.2508240868262,
+        123.17442162902381
+      ],
+      "objective_upper": [
+        5445.386549782455,
+        253.39924947343482
+      ],
+      "constant_objective_columns_0based": [],
+      "centroids_normalized": [
+        [
+          0.04220423896611997,
+          0.8900852190403896
+        ],
+        [
+          0.056935497458636714,
+          0.5756680316939013
+        ],
+        [
+          0.10195131542079862,
+          0.26137647706183254
+        ],
+        [
+          0.3815114985928743,
+          0.179114578224744
+        ],
+        [
+          0.8002200355962389,
+          0.09003623656798393
+        ]
+      ],
+      "centroids_raw": [
+        [
+          1625.567057283405,
+          239.08561604541342
+        ],
+        [
+          1684.317315561868,
+          198.14069195189307
+        ],
+        [
+          1863.846507398177,
+          157.2121283569796
+        ],
+        [
+          2978.770461388746,
+          146.4995867427654
+        ],
+        [
+          4648.636936465615,
+          134.89937503584818
+        ]
+      ],
+      "inertia_weighted": 0.0071700412620645864,
+      "n_solutions": 162,
+      "algorithms": {
+        "MOBO": {
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "total_runs": 10,
+          "n_solutions": 67
+        },
+        "NSGA": {
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "total_runs": 10,
+          "n_solutions": 95
+        }
+      },
+      "regions": {
+        "1": {
+          "MOBO": {
+            "n_solutions": 11,
+            "runs_present": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              7,
+              9
+            ],
+            "runs_covered": 7,
+            "total_runs": 10,
+            "sparse_notice": ""
+          },
+          "NSGA": {
+            "n_solutions": 5,
+            "runs_present": [
+              0,
+              2,
+              5
+            ],
+            "runs_covered": 3,
+            "total_runs": 10,
+            "sparse_notice": ""
+          }
+        },
+        "2": {
+          "MOBO": {
+            "n_solutions": 3,
+            "runs_present": [
+              0,
+              2,
+              4
+            ],
+            "runs_covered": 3,
+            "total_runs": 10,
+            "sparse_notice": "Fewer than 5 PS; interpret range cautiously"
+          },
+          "NSGA": {
+            "n_solutions": 18,
+            "runs_present": [
+              0,
+              1,
+              3,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "runs_covered": 8,
+            "total_runs": 10,
+            "sparse_notice": ""
+          }
+        },
+        "3": {
+          "MOBO": {
+            "n_solutions": 35,
+            "runs_present": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "runs_covered": 10,
+            "total_runs": 10,
+            "sparse_notice": ""
+          },
+          "NSGA": {
+            "n_solutions": 55,
+            "runs_present": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "runs_covered": 10,
+            "total_runs": 10,
+            "sparse_notice": ""
+          }
+        },
+        "4": {
+          "MOBO": {
+            "n_solutions": 11,
+            "runs_present": [
+              0,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "runs_covered": 7,
+            "total_runs": 10,
+            "sparse_notice": ""
+          },
+          "NSGA": {
+            "n_solutions": 9,
+            "runs_present": [
+              3,
+              4,
+              6,
+              7,
+              8
+            ],
+            "runs_covered": 5,
+            "total_runs": 10,
+            "sparse_notice": ""
+          }
+        },
+        "5": {
+          "MOBO": {
+            "n_solutions": 7,
+            "runs_present": [
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "runs_covered": 7,
+            "total_runs": 10,
+            "sparse_notice": ""
+          },
+          "NSGA": {
+            "n_solutions": 8,
+            "runs_present": [
+              2,
+              3,
+              7,
+              8
+            ],
+            "runs_covered": 4,
+            "total_runs": 10,
+            "sparse_notice": ""
+          }
+        }
+      }
+    },
+    "Junction": {
+      "dimension": 29,
+      "important_variables": [
+        1,
+        3,
+        4,
+        6,
+        7
+      ],
+      "K": 5,
+      "objective_lower": [
+        0.016316542736968562,
+        0.0724512489164688,
+        0.06814679983222824,
+        0.06566966541999393
+      ],
+      "objective_upper": [
+        0.07350412723449,
+        0.4994706486680681,
+        0.2663350303344345,
+        0.26088699080157685
+      ],
+      "constant_objective_columns_0based": [],
+      "centroids_normalized": [
+        [
+          0.15391445853966693,
+          0.7844779999658253,
+          0.08214707394350326,
+          0.08073677429320672
+        ],
+        [
+          0.18524219819467286,
+          0.4809397204502521,
+          0.10878207890863165,
+          0.17411590540044178
+        ],
+        [
+          0.22585721897845326,
+          0.16054802616300468,
+          0.13410853731693223,
+          0.22701432302408106
+        ],
+        [
+          0.3710850327995082,
+          0.12772247050510532,
+          0.28018237557959486,
+          0.4374064553347028
+        ],
+        [
+          0.39579654603106595,
+          0.030264435497632358,
+          0.48694179439520413,
+          0.7016480798546405
+        ]
+      ],
+      "centroids_raw": [
+        [
+          0.025118538840096023,
+          0.4074385735802107,
+          0.08442738305802505,
+          0.08143088255745029
+        ],
+        [
+          0.02691009659873303,
+          0.2778218396598374,
+          0.08970612756148132,
+          0.09966010677866088
+        ],
+        [
+          0.029232771531674064,
+          0.14100837067989913,
+          0.09472553353831013,
+          0.10998679438406574
+        ],
+        [
+          0.03753799940595595,
+          0.12699122160635024,
+          0.12367564906625271,
+          0.15105898373507343
+        ],
+        [
+          0.038951191156947285,
+          0.08537474999648877,
+          0.1646529324209829,
+          0.20264352692834015
+        ]
+      ],
+      "inertia_weighted": 0.02706505712373798,
+      "n_solutions": 462,
+      "algorithms": {
+        "MOBO": {
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "total_runs": 10,
+          "n_solutions": 341
+        },
+        "NSGA": {
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "total_runs": 10,
+          "n_solutions": 121
+        }
+      },
+      "regions": {
+        "1": {
+          "MOBO": {
+            "n_solutions": 144,
+            "runs_present": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "runs_covered": 10,
+            "total_runs": 10,
+            "sparse_notice": ""
+          },
+          "NSGA": {
+            "n_solutions": 8,
+            "runs_present": [
+              4,
+              5,
+              6,
+              8,
+              9
+            ],
+            "runs_covered": 5,
+            "total_runs": 10,
+            "sparse_notice": ""
+          }
+        },
+        "2": {
+          "MOBO": {
+            "n_solutions": 118,
+            "runs_present": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "runs_covered": 10,
+            "total_runs": 10,
+            "sparse_notice": ""
+          },
+          "NSGA": {
+            "n_solutions": 33,
+            "runs_present": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "runs_covered": 8,
+            "total_runs": 10,
+            "sparse_notice": ""
+          }
+        },
+        "3": {
+          "MOBO": {
+            "n_solutions": 51,
+            "runs_present": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "runs_covered": 10,
+            "total_runs": 10,
+            "sparse_notice": ""
+          },
+          "NSGA": {
+            "n_solutions": 41,
+            "runs_present": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "runs_covered": 10,
+            "total_runs": 10,
+            "sparse_notice": ""
+          }
+        },
+        "4": {
+          "MOBO": {
+            "n_solutions": 25,
+            "runs_present": [
+              0,
+              1,
+              2,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "runs_covered": 9,
+            "total_runs": 10,
+            "sparse_notice": ""
+          },
+          "NSGA": {
+            "n_solutions": 28,
+            "runs_present": [
+              0,
+              3,
+              4,
+              5,
+              7,
+              8,
+              9
+            ],
+            "runs_covered": 7,
+            "total_runs": 10,
+            "sparse_notice": ""
+          }
+        },
+        "5": {
+          "MOBO": {
+            "n_solutions": 3,
+            "runs_present": [
+              1
+            ],
+            "runs_covered": 1,
+            "total_runs": 10,
+            "sparse_notice": "Fewer than 5 PS; interpret range cautiously"
+          },
+          "NSGA": {
+            "n_solutions": 11,
+            "runs_present": [
+              0,
+              3,
+              4,
+              5,
+              8,
+              9
+            ],
+            "runs_covered": 6,
+            "total_runs": 10,
+            "sparse_notice": ""
+          }
+        }
+      }
+    },
+    "Reactor": {
+      "dimension": 50,
+      "important_variables": [
+        1,
+        3
+      ],
+      "K": 5,
+      "objective_lower": [
+        -140.775391707127,
+        11.026032658821588
+      ],
+      "objective_upper": [
+        -9.193861407401084,
+        948.5517006731172
+      ],
+      "constant_objective_columns_0based": [],
+      "centroids_normalized": [
+        [
+          0.07840488442204374,
+          0.7740986166153742
+        ],
+        [
+          0.2841231273365952,
+          0.5727295251715389
+        ],
+        [
+          0.5486691406542521,
+          0.3541782568993604
+        ],
+        [
+          0.780898944124987,
+          0.15442044331525107
+        ],
+        [
+          0.9610278127376991,
+          0.03410244091999895
+        ]
+      ],
+      "centroids_raw": [
+        [
+          -130.45875703190134,
+          736.7633553100924
+        ],
+        [
+          -103.3900358186339,
+          547.9746633367789
+        ],
+        [
+          -68.58066655160493,
+          343.07723955453326
+        ],
+        [
+          -38.02351362972105,
+          155.79916193301602
+        ],
+        [
+          -14.321881446502104,
+          42.997946363261654
+        ]
+      ],
+      "inertia_weighted": 0.00636590798990478,
+      "n_solutions": 258,
+      "algorithms": {
+        "MOBO": {
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "total_runs": 5,
+          "n_solutions": 120
+        },
+        "NSGA": {
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "total_runs": 5,
+          "n_solutions": 138
+        }
+      },
+      "regions": {
+        "1": {
+          "MOBO": {
+            "n_solutions": 2,
+            "runs_present": [
+              1,
+              4
+            ],
+            "runs_covered": 2,
+            "total_runs": 5,
+            "sparse_notice": "Fewer than 5 PS; interpret range cautiously"
+          },
+          "NSGA": {
+            "n_solutions": 11,
+            "runs_present": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "runs_covered": 5,
+            "total_runs": 5,
+            "sparse_notice": ""
+          }
+        },
+        "2": {
+          "MOBO": {
+            "n_solutions": 9,
+            "runs_present": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "runs_covered": 5,
+            "total_runs": 5,
+            "sparse_notice": ""
+          },
+          "NSGA": {
+            "n_solutions": 19,
+            "runs_present": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "runs_covered": 5,
+            "total_runs": 5,
+            "sparse_notice": ""
+          }
+        },
+        "3": {
+          "MOBO": {
+            "n_solutions": 12,
+            "runs_present": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "runs_covered": 5,
+            "total_runs": 5,
+            "sparse_notice": ""
+          },
+          "NSGA": {
+            "n_solutions": 20,
+            "runs_present": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "runs_covered": 5,
+            "total_runs": 5,
+            "sparse_notice": ""
+          }
+        },
+        "4": {
+          "MOBO": {
+            "n_solutions": 17,
+            "runs_present": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "runs_covered": 5,
+            "total_runs": 5,
+            "sparse_notice": ""
+          },
+          "NSGA": {
+            "n_solutions": 24,
+            "runs_present": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "runs_covered": 5,
+            "total_runs": 5,
+            "sparse_notice": ""
+          }
+        },
+        "5": {
+          "MOBO": {
+            "n_solutions": 80,
+            "runs_present": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "runs_covered": 5,
+            "total_runs": 5,
+            "sparse_notice": ""
+          },
+          "NSGA": {
+            "n_solutions": 64,
+            "runs_present": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "runs_covered": 5,
+            "total_runs": 5,
+            "sparse_notice": ""
+          }
+        }
+      }
+    },
+    "Aircraft": {
+      "dimension": 55,
+      "important_variables": [
+        8,
+        9,
+        10,
+        45,
+        47
+      ],
+      "K": 5,
+      "objective_lower": [
+        26.27888586232844,
+        4.00343325373271,
+        -59.84613033011556
+      ],
+      "objective_upper": [
+        54.972255384870394,
+        7.1846760218396275,
+        9.190946059532125
+      ],
+      "constant_objective_columns_0based": [],
+      "centroids_normalized": [
+        [
+          0.14789877727708506,
+          0.11835501621249375,
+          0.7908004288719979
+        ],
+        [
+          0.22453258821409267,
+          0.5968412501512879,
+          0.6475850481783765
+        ],
+        [
+          0.3809474795566514,
+          0.15208009207790418,
+          0.5196961625719541
+        ],
+        [
+          0.5865260207744589,
+          0.5041069524055786,
+          0.18472368658793054
+        ],
+        [
+          0.6560319749547101,
+          0.11676913142112119,
+          0.12039702227940652
+        ]
+      ],
+      "centroids_raw": [
+        [
+          30.522600130671975,
+          4.379949293127883,
+          -5.251580713113292
+        ],
+        [
+          32.72148238580815,
+          5.902130164484386,
+          -15.138751890231305
+        ],
+        [
+          37.209552661928434,
+          4.487236946828577,
+          -23.967826655228805
+        ],
+        [
+          43.10829371099611,
+          5.6071198504253745,
+          -47.09334706816726
+        ],
+        [
+          45.10265373830693,
+          4.374904208604278,
+          -51.534271905926055
+        ]
+      ],
+      "inertia_weighted": 0.03239507266446785,
+      "n_solutions": 422,
+      "algorithms": {
+        "MOBO": {
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "total_runs": 5,
+          "n_solutions": 230
+        },
+        "NSGA": {
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "total_runs": 5,
+          "n_solutions": 192
+        }
+      },
+      "regions": {
+        "1": {
+          "MOBO": {
+            "n_solutions": 115,
+            "runs_present": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "runs_covered": 5,
+            "total_runs": 5,
+            "sparse_notice": ""
+          },
+          "NSGA": {
+            "n_solutions": 39,
+            "runs_present": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "runs_covered": 5,
+            "total_runs": 5,
+            "sparse_notice": ""
+          }
+        },
+        "2": {
+          "MOBO": {
+            "n_solutions": 29,
+            "runs_present": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "runs_covered": 5,
+            "total_runs": 5,
+            "sparse_notice": ""
+          },
+          "NSGA": {
+            "n_solutions": 53,
+            "runs_present": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "runs_covered": 5,
+            "total_runs": 5,
+            "sparse_notice": ""
+          }
+        },
+        "3": {
+          "MOBO": {
+            "n_solutions": 44,
+            "runs_present": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "runs_covered": 5,
+            "total_runs": 5,
+            "sparse_notice": ""
+          },
+          "NSGA": {
+            "n_solutions": 40,
+            "runs_present": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "runs_covered": 5,
+            "total_runs": 5,
+            "sparse_notice": ""
+          }
+        },
+        "4": {
+          "MOBO": {
+            "n_solutions": 13,
+            "runs_present": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "runs_covered": 5,
+            "total_runs": 5,
+            "sparse_notice": ""
+          },
+          "NSGA": {
+            "n_solutions": 21,
+            "runs_present": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "runs_covered": 5,
+            "total_runs": 5,
+            "sparse_notice": ""
+          }
+        },
+        "5": {
+          "MOBO": {
+            "n_solutions": 29,
+            "runs_present": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "runs_covered": 5,
+            "total_runs": 5,
+            "sparse_notice": ""
+          },
+          "NSGA": {
+            "n_solutions": 39,
+            "runs_present": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "runs_covered": 5,
+            "total_runs": 5,
+            "sparse_notice": ""
+          }
+        }
+      }
+    },
+    "Corridor": {
+      "dimension": 60,
+      "important_variables": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        22,
+        26
+      ],
+      "K": 5,
+      "objective_lower": [
+        0.1162625737609686,
+        0.11670636752702199,
+        0.13424032544950895,
+        0.18517504887151234
+      ],
+      "objective_upper": [
+        0.38384137952120345,
+        0.5623030671012716,
+        0.3865064021478692,
+        0.572224631242225
+      ],
+      "constant_objective_columns_0based": [],
+      "centroids_normalized": [
+        [
+          0.04910666109182674,
+          0.47414647949618927,
+          0.14479253872112305,
+          0.1367577195491542
+        ],
+        [
+          0.061223084764924635,
+          0.13870492791312844,
+          0.08643426527147574,
+          0.12965943958533976
+        ],
+        [
+          0.12465177496224362,
+          0.09670992471501652,
+          0.22305634880985648,
+          0.392435350091164
+        ],
+        [
+          0.4673281276912269,
+          0.07275728105512436,
+          0.5403388978298876,
+          0.45208034215598436
+        ],
+        [
+          0.5558866424361903,
+          0.025803720014047862,
+          0.6934350657784294,
+          0.9094943465200118
+        ]
+      ],
+      "centroids_raw": [
+        [
+          0.1294024754907922,
+          0.3279844739052735,
+          0.17076657112788207,
+          0.23810706710898352
+        ],
+        [
+          0.13264457366732477,
+          0.17851282561979623,
+          0.15604475844184945,
+          0.23535968081343875
+        ],
+        [
+          0.1496167468412593,
+          0.15979999079610752,
+          0.1905098754464324,
+          0.33706698723180173
+        ],
+        [
+          0.24130967606675363,
+          0.14912677183518147,
+          0.27054949929257077,
+          0.360152556500995
+        ],
+        [
+          0.2650060576821111,
+          0.12820442000201973,
+          0.30917046893850264,
+          0.5371944558606071
+        ]
+      ],
+      "inertia_weighted": 0.01909041843054132,
+      "n_solutions": 353,
+      "algorithms": {
+        "MOBO": {
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "total_runs": 10,
+          "n_solutions": 188
+        },
+        "NSGA": {
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "total_runs": 10,
+          "n_solutions": 165
+        }
+      },
+      "regions": {
+        "1": {
+          "MOBO": {
+            "n_solutions": 7,
+            "runs_present": [
+              1,
+              2,
+              4,
+              7,
+              9
+            ],
+            "runs_covered": 5,
+            "total_runs": 10,
+            "sparse_notice": ""
+          },
+          "NSGA": {
+            "n_solutions": 12,
+            "runs_present": [
+              1,
+              3,
+              4,
+              6,
+              7,
+              8,
+              9
+            ],
+            "runs_covered": 7,
+            "total_runs": 10,
+            "sparse_notice": ""
+          }
+        },
+        "2": {
+          "MOBO": {
+            "n_solutions": 154,
+            "runs_present": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "runs_covered": 10,
+            "total_runs": 10,
+            "sparse_notice": ""
+          },
+          "NSGA": {
+            "n_solutions": 66,
+            "runs_present": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "runs_covered": 10,
+            "total_runs": 10,
+            "sparse_notice": ""
+          }
+        },
+        "3": {
+          "MOBO": {
+            "n_solutions": 11,
+            "runs_present": [
+              0,
+              4,
+              6,
+              7,
+              8,
+              9
+            ],
+            "runs_covered": 6,
+            "total_runs": 10,
+            "sparse_notice": ""
+          },
+          "NSGA": {
+            "n_solutions": 53,
+            "runs_present": [
+              0,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "runs_covered": 9,
+            "total_runs": 10,
+            "sparse_notice": ""
+          }
+        },
+        "4": {
+          "MOBO": {
+            "n_solutions": 6,
+            "runs_present": [
+              2,
+              3,
+              6,
+              7,
+              8,
+              9
+            ],
+            "runs_covered": 6,
+            "total_runs": 10,
+            "sparse_notice": ""
+          },
+          "NSGA": {
+            "n_solutions": 27,
+            "runs_present": [
+              0,
+              3,
+              4,
+              6,
+              7,
+              9
+            ],
+            "runs_covered": 6,
+            "total_runs": 10,
+            "sparse_notice": ""
+          }
+        },
+        "5": {
+          "MOBO": {
+            "n_solutions": 10,
+            "runs_present": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "runs_covered": 10,
+            "total_runs": 10,
+            "sparse_notice": ""
+          },
+          "NSGA": {
+            "n_solutions": 7,
+            "runs_present": [
+              0,
+              2,
+              6,
+              7
+            ],
+            "runs_covered": 4,
+            "total_runs": 10,
+            "sparse_notice": ""
+          }
+        }
+      }
+    },
+    "WFG3": {
+      "dimension": 100,
+      "important_variables": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "K": 5,
+      "objective_lower": [
+        0.46642551581083486,
+        0.46642551581083486,
+        0.46642551581083486,
+        0.46642551581083486,
+        0.48562496751088013
+      ],
+      "objective_upper": [
+        1.5084413220769575,
+        2.8262678167644855,
+        4.833333333333333,
+        7.333333333333333,
+        10.506104889076763
+      ],
+      "constant_objective_columns_0based": [],
+      "centroids_normalized": [
+        [
+          0.12577809524617362,
+          0.07811730616471141,
+          0.08809000604228293,
+          0.11759972243630232,
+          0.8082355769020076
+        ],
+        [
+          0.21031372803164278,
+          0.15423497748935558,
+          0.2048786910119095,
+          0.2998101648725111,
+          0.48568716951751073
+        ],
+        [
+          0.2318979421679323,
+          0.17509430814839363,
+          0.21961132842728284,
+          0.6593339011126027,
+          0.1525122850078759
+        ],
+        [
+          0.2853827276872046,
+          0.2181955815263577,
+          0.5258561746887199,
+          0.3535436337673197,
+          0.14059865040554984
+        ],
+        [
+          0.4711609188121853,
+          0.34831739988586,
+          0.28361281178340647,
+          0.3482520502117074,
+          0.14830727674727187
+        ]
+      ],
+      "centroids_raw": [
+        [
+          0.5974882791393936,
+          0.6507700393348682,
+          0.8511064518424842,
+          1.2739719691471552,
+          8.584533337752665
+        ],
+        [
+          0.6855757446945612,
+          0.8303957399768502,
+          1.3611118732345189,
+          2.525194280746591,
+          5.352443497823262
+        ],
+        [
+          0.7080668369904075,
+          0.8796204708356277,
+          1.425447942736437,
+          4.994010635718572,
+          2.0138712572244337
+        ],
+        [
+          0.7637988288962427,
+          0.9813326789779147,
+          2.7627909559514823,
+          2.8941770583629536,
+          1.894490920898953
+        ],
+        [
+          0.9573826405080013,
+          1.2883996502196755,
+          1.7049365207373293,
+          2.857840241877846,
+          1.9717350563790328
+        ]
+      ],
+      "inertia_weighted": 0.04044764008375272,
+      "n_solutions": 7423,
+      "algorithms": {
+        "MOBO": {
+          "repetitions": [
+            0,
+            1,
+            3,
+            4,
+            5,
+            6,
+            7,
+            9
+          ],
+          "total_runs": 8,
+          "n_solutions": 3323
+        },
+        "NSGA": {
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "total_runs": 10,
+          "n_solutions": 4100
+        }
+      },
+      "regions": {
+        "1": {
+          "MOBO": {
+            "n_solutions": 990,
+            "runs_present": [
+              0,
+              1,
+              3,
+              4,
+              5,
+              6,
+              7,
+              9
+            ],
+            "runs_covered": 8,
+            "total_runs": 8,
+            "sparse_notice": ""
+          },
+          "NSGA": {
+            "n_solutions": 806,
+            "runs_present": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "runs_covered": 10,
+            "total_runs": 10,
+            "sparse_notice": ""
+          }
+        },
+        "2": {
+          "MOBO": {
+            "n_solutions": 1079,
+            "runs_present": [
+              0,
+              1,
+              3,
+              4,
+              5,
+              6,
+              7,
+              9
+            ],
+            "runs_covered": 8,
+            "total_runs": 8,
+            "sparse_notice": ""
+          },
+          "NSGA": {
+            "n_solutions": 765,
+            "runs_present": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "runs_covered": 10,
+            "total_runs": 10,
+            "sparse_notice": ""
+          }
+        },
+        "3": {
+          "MOBO": {
+            "n_solutions": 643,
+            "runs_present": [
+              0,
+              1,
+              3,
+              4,
+              5,
+              6,
+              7,
+              9
+            ],
+            "runs_covered": 8,
+            "total_runs": 8,
+            "sparse_notice": ""
+          },
+          "NSGA": {
+            "n_solutions": 759,
+            "runs_present": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "runs_covered": 10,
+            "total_runs": 10,
+            "sparse_notice": ""
+          }
+        },
+        "4": {
+          "MOBO": {
+            "n_solutions": 327,
+            "runs_present": [
+              0,
+              1,
+              3,
+              4,
+              5,
+              6,
+              7,
+              9
+            ],
+            "runs_covered": 8,
+            "total_runs": 8,
+            "sparse_notice": ""
+          },
+          "NSGA": {
+            "n_solutions": 805,
+            "runs_present": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "runs_covered": 10,
+            "total_runs": 10,
+            "sparse_notice": ""
+          }
+        },
+        "5": {
+          "MOBO": {
+            "n_solutions": 284,
+            "runs_present": [
+              0,
+              1,
+              3,
+              4,
+              5,
+              6,
+              7,
+              9
+            ],
+            "runs_covered": 8,
+            "total_runs": 8,
+            "sparse_notice": ""
+          },
+          "NSGA": {
+            "n_solutions": 965,
+            "runs_present": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "runs_covered": 10,
+            "total_runs": 10,
+            "sparse_notice": ""
+          }
+        }
+      }
+    }
+  }
+}

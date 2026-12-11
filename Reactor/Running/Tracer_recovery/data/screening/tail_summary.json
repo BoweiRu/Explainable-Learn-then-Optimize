@@ -1,0 +1,17 @@
+{
+  "status": "tail_resolved",
+  "end_time_cap_s": 180,
+  "last_sample_s": 133.40345882774284,
+  "sample_count": 3215,
+  "last_above_threshold_s": 123.3624694847885,
+  "continuous_low_tail_s": 10.040989342954333,
+  "tail_rule": "t >= 60 s and both absolute concentration and outward tracer rate below or equal to 0.1% of their own peak for at least 10 s",
+  "outlet_area_mean_s_peak": 0.001741305609901193,
+  "equivalent_outward_tracer_kg_s_peak": 1.566462395056045e-06,
+  "equivalent_outward_tracer_kg_s_last": 0.0,
+  "equivalent_tracer_mass_kg_per_unit_inlet_mass_fraction": 1.5030688526719787e-05,
+  "rho_kg_m3_assumed": 990.0,
+  "outward_flux": "Advective only. Sum of phi*s over outlet faces with phi>0 at each CFD time step. s is normalized. Equivalent kg/s uses rho=990 and a unit inlet mass fraction.",
+  "flux_weighted_mean_time_s": 47.47944765826651,
+  "flux_rtd_scope": "Normalized over the simulated observation window. Use as complete-tail evidence only if status is tail_resolved."
+}

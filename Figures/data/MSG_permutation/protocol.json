@@ -1,0 +1,129 @@
+{
+  "systems": [
+    {
+      "system": "Malaria",
+      "n_train": 40,
+      "n_test": 1000,
+      "input_dimension": 23,
+      "outputs": 2,
+      "source_sha256": {
+        "Malaria/MSG/Training_set.xlsx": "1b917ba3428d747a5944e2c00a694d8e899f4025e0ace49798c4f28fe60c2cd0",
+        "Malaria/MSG/y_Training_set.xlsx": "917378868b4a728ac09cf928a77a138e8f6d3ec5ab272d78c788e1003a60aaaf",
+        "Malaria/MSG/Testing_set.xlsx": "d9e27a2837a0e1e534f0a1dc99f806ab3fadf99f25ea78b1ec333c201d7ed12d",
+        "Malaria/MSG/y_Testing_set.xlsx": "c86da249f9924135aebfae1545cadadd28ab2d1d80020f8f6409cefa96f3108e",
+        "Malaria/MSG/MSG.py": "cd4732414a7426f4d7c3a2b1d6e151967f8285a4de17742186870cb0c5b0114a"
+      },
+      "prepared_data_sha256": "50bf277f2dbbb35084a54a0831b66f04bc981bcb7c85e3460ac9b1914aec3872"
+    },
+    {
+      "system": "Junction",
+      "n_train": 60,
+      "n_test": 1000,
+      "input_dimension": 29,
+      "outputs": 4,
+      "source_sha256": {
+        "Junction/MSG/Training_set.xlsx": "dc4cf39ac5a6df440a22f51676b4c6c77ec7d15f085e400ab791e630e23a22a7",
+        "Junction/MSG/y_Training_set.xlsx": "c819f61267838b817e78301b4e7f2cb2c5af3da48e739cac33d9706a52e59e1b",
+        "Junction/MSG/Testing_set.xlsx": "8356abeb330b1623b874fb81b66740cba41c5457ab31fc78cabb838d9ac074ce",
+        "Junction/MSG/y_Testing_set.xlsx": "22961d9f7a17e0cce40f75adbb96b29ade21ebe84ae654b7c55b7713cf0f8b65",
+        "Junction/MSG/MSG.py": "3f1e39733c265480cd8b6cf7f16496822f85c927577c01546f6d3ddf2521d0ac"
+      },
+      "prepared_data_sha256": "e276fab4bd2558918a5c2996b7f5d55d26f1ed3a3adf245f5cc87ca948bb9297"
+    },
+    {
+      "system": "Reactor",
+      "n_train": 150,
+      "n_test": 1000,
+      "input_dimension": 50,
+      "outputs": 2,
+      "source_sha256": {
+        "Reactor/MSG/Training_set.xlsx": "23752475f2b5b1381cdb444108e3b8df4acaa7585798dcbdd8a931ff2a75f427",
+        "Reactor/MSG/y_Training_set.xlsx": "715ebc090c87ebcdf3cc3ffc56410c3b1f449479fa162264dfb7a5f7f5bc16ab",
+        "Reactor/MSG/Testing_set.xlsx": "14312e008ec78ee686c2d3087e3e8d3c66578b6d0f7e63868eb910d658b6d556",
+        "Reactor/MSG/y_Testing_set.xlsx": "0db2fc70b1f11df333830cca4a5ddcc6541770e6298570dffe923b2e81dbcdaf",
+        "Reactor/MSG/MSG.py": "e6475a7e9e5da136c8d2bcceaf42db881897ef327996f155e7bf2e7d4170a4b4"
+      },
+      "prepared_data_sha256": "67588f16c6d2a17b72ae2a98f570c8608837432a186b88e5639725392e96c587"
+    },
+    {
+      "system": "Aircraft",
+      "n_train": 180,
+      "n_test": 1000,
+      "input_dimension": 55,
+      "outputs": 3,
+      "source_sha256": {
+        "Aircraft/MSG/Training_set.xlsx": "7a83664cdc9ef347219ebb6a9bee4748b24e54e2b71efb2dcdf4da599acd19dc",
+        "Aircraft/MSG/y_Training_set.xlsx": "d75f1edf027f8ada2cbad93a2166d4f4d49a1f01aed78fff7f1d273c2dd26ccb",
+        "Aircraft/MSG/Testing_set.xlsx": "91d13ac8106d7640e2f587588c1be101427c57d2d028f3aac90bd42e30799eb0",
+        "Aircraft/MSG/y_Testing_set.xlsx": "694d590003eee7e67a89aef43213a1daa7a73b30a5a973e879cc9cee487e50b7",
+        "Aircraft/MSG/MSG.py": "7d83ef07d52289124a3053185098278cf8b919e39ecae11f161a62e6a2d667d0"
+      },
+      "prepared_data_sha256": "a64727ea7036e80651e739312667738cb3ed0aaca8a80afa4daad60125cbd735"
+    },
+    {
+      "system": "Corridor",
+      "n_train": 180,
+      "n_test": 1000,
+      "input_dimension": 60,
+      "outputs": 4,
+      "source_sha256": {
+        "Corridor/MSG/Training_set.xlsx": "bb2f8fc3f0879501323e691d99e449cf199dfa4e8ecd5780362045cf38f3f900",
+        "Corridor/MSG/y_Training_set.xlsx": "8a72432b6c3c1d4488ac7906b2c5b5954a3a278f6d4195552a3872851bd2acdc",
+        "Corridor/MSG/Testing_set.xlsx": "3218ad48ce62586217821d92dae8a098d17a1aeaf6441c621ae108545bcf877c",
+        "Corridor/MSG/y_Testing_set.xlsx": "3091523dae23cabb5637ba75d24e6dbcb134dc890c4a7d0a1312cf57a81bff8b",
+        "Corridor/MSG/MSG.py": "7d83ef07d52289124a3053185098278cf8b919e39ecae11f161a62e6a2d667d0"
+      },
+      "prepared_data_sha256": "db591f9601b0f8b10308b78c29743ad85f14227ab9a48145e01bd9638ec58782"
+    },
+    {
+      "system": "WFG3",
+      "n_train": 400,
+      "n_test": 1000,
+      "input_dimension": 100,
+      "outputs": 5,
+      "source_sha256": {
+        "WFG3/MSG/Training_set.xlsx": "057986a3d0ac8afceaefff63b5cf0c71773ef771dd4e67b05ae37d5247d9e219",
+        "WFG3/MSG/y_Training_set.xlsx": "50c0e6d13a66a58977ffc71c46cab1ae3eaddd0d9b9688d1a21107dddfc6c020",
+        "WFG3/MSG/Testing_set.xlsx": "52b94371d05c515b59599eb3073cfd847247bec4f6f65bf3c8f1bcd2bac97f58",
+        "WFG3/MSG/y_Testing_set.xlsx": "b25ad0ad102ba73b465367c490da8e4e66d092564b415535aa886107a2944db4",
+        "WFG3/MSG/MSG.py": "48440f7705add3dc12931dfa02afe082073d597bbbfa77a23e1f0c23d4a610f1"
+      },
+      "prepared_data_sha256": "d82869fc1cbe3617eb97265b5aa505efd10fc24c7a033ebaeef32a4b288eeca6"
+    }
+  ],
+  "permutations_per_system": 1000,
+  "fit_seed": 20261118,
+  "permutation_seed": 20261119,
+  "primary_statistic": "Equal-weight mean of per-output test R2; each output uses its own fixed test SST.",
+  "primary_formula": "T = mean_j[1 - sum_i((y_ij - yhat_ij)^2) / sum_i((y_ij - mean_test(y_j))^2)]",
+  "secondary_statistics": "Per-output R2, minimum per-output R2, and equal-weight mean normalized MAE in percent (same definition as the ECDF figures).",
+  "permutation": "One permutation of all training X rows jointly across columns; Y is fixed. This preserves within-X and within-Y dependence and breaks X-Y row pairing.",
+  "test_design": "Fixed independent first 1000 existing test rows. Test inputs and targets unchanged. Not OOF/CV.",
+  "algorithm": "Import each original MSG.py BaggingMeta; ten bootstrap XGBoost models, one GP per output with ten optimizer restarts. Same global fit seed for observed and all permuted fits. All preprocessing refit within each training fit.",
+  "observed": "One fresh, unpermuted fit under exactly the same algorithm seed and settings as each null fit. Historical ten-fit predictions are not the observed test statistic.",
+  "null": "Training input-target pairings are exchangeable under no predictive association. Inference conditional on these training/test samples and algorithm seed; not a causal test.",
+  "p_value": "Upper-tail Monte Carlo p=(1+count(T_perm>=T_obs))/(B+1). Minimum attainable at B=1000 is 1/1001, not p<0.001.",
+  "multiplicity": "Report raw Monte Carlo p and Holm-adjusted p across six system-level primary tests. Per-output values are exploratory.",
+  "hyperparameter_selection": "No hyperparameter tuning or selection on test outcomes; original source defaults fixed.",
+  "versions": {
+    "python": "3.9.25",
+    "numpy": "1.20.3",
+    "scipy": "1.7.1",
+    "sklearn": "0.24.2",
+    "xgboost": "2.0.3"
+  },
+  "new_simulator_evaluations": 0,
+  "execution_host": "Dell / xlo account",
+  "execution_environment": "Python environment used for the completed Dell experiment",
+  "previous_Mac_results": "Retained on Mac as a separate partial experiment; not imported into this Dell-only run.",
+  "expected_fits": 6006,
+  "reference_data_verified": true,
+  "preparation_versions": {
+    "python": "3.9.7",
+    "numpy": "1.20.3",
+    "scipy": "1.7.1",
+    "sklearn": "0.24.2",
+    "xgboost": "2.0.3"
+  },
+  "execution_scope": "Fresh six observed fits and 6000 permuted fits on Dell only; no Mac prediction results imported."
+}

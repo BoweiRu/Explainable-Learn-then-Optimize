@@ -1,0 +1,377 @@
+{
+  "systems": [
+    {
+      "name": "Malaria",
+      "d": 23,
+      "data_file": "../../../Malaria/Learning/PT-convergence.npy",
+      "start_index": 7,
+      "chosen_exponent": 12,
+      "color": "#F4C950",
+      "metric": "sum_total_indices",
+      "source_path": "Malaria/Learning/Monte Carlo sample convergence curve.py",
+      "source_sha256": "ffeb000cf22d0efa16fe8e4377ae56267ee7b7ad77c0bf3fb7288aea8843006b",
+      "data_sha256": "1ac24eb0e152b4e973d16ae31da2e38955dd75ead202f7cb29dbd4905f8756b0",
+      "expected_from_original_code": {
+        "x_zero_based": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "y": [
+          1.181694797214288,
+          1.0861424635621382,
+          1.0640657257537316,
+          1.0716802140696975,
+          1.065182275304047,
+          1.0638606457038708,
+          1.0623051457536004,
+          1.063658186831336,
+          1.0610545168908712,
+          1.0618477998426448,
+          1.0618038240533836,
+          1.0617119011688094,
+          1.0617641847454764
+        ],
+        "chosen_exponent": 12,
+        "chosen_y": 1.065182275304047
+      },
+      "best_size_annotation": {
+        "text": "The best size",
+        "font_family": "Arial",
+        "font_size_pt": 34.0,
+        "font_weight": "bold",
+        "offset_points": [
+          0.9,
+          30.8
+        ]
+      }
+    },
+    {
+      "name": "Junction",
+      "d": 29,
+      "data_file": "../../../Junction/Learning/PT-convergence.npy",
+      "start_index": 3,
+      "chosen_exponent": 11,
+      "color": "#98CF85",
+      "metric": "sum_total_indices",
+      "source_path": "Junction/Learning/Monte Carlo sample convergence curve.py",
+      "source_sha256": "85cf7ff360157bc63c72dbd63ddf49a0d4a23aad649ce5ad6ba168932b55499e",
+      "data_sha256": "4d7041f18ea99b2be82d01f5ffa1d3f8eed61356913065af93f7fdfcd173b75b",
+      "expected_from_original_code": {
+        "x_zero_based": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "y": [
+          1.4178815346779206,
+          1.0921636663276044,
+          1.016656571072365,
+          0.9969129399336286,
+          1.040831671823559,
+          1.1139849652860638,
+          1.1085651611771166,
+          1.0993849215556808,
+          1.1008696928525528,
+          1.0973443636209685,
+          1.09325385640613,
+          1.0934742354957414,
+          1.0948538823263516,
+          1.0945231266578888,
+          1.0943824476259254,
+          1.094535572487193,
+          1.0945647880248794
+        ],
+        "chosen_exponent": 11,
+        "chosen_y": 1.0993849215556808
+      },
+      "best_size_annotation": {
+        "text": "The best size",
+        "font_family": "Arial",
+        "font_size_pt": 34.0,
+        "font_weight": "bold",
+        "offset_points": [
+          -0.5,
+          31.3
+        ]
+      }
+    },
+    {
+      "name": "Reactor",
+      "d": 50,
+      "data_file": "../../../Reactor/Learning/PT-convergence.npy",
+      "start_index": 4,
+      "chosen_exponent": 15,
+      "color": "#E88A82",
+      "metric": "sum_total_indices",
+      "source_path": "Reactor/Learning/Monte Carlo sample convergence curve.py",
+      "source_sha256": "93280deb4cb70683829927948f13b9f196e07d09c0949e8aeefa3ed5caff57a0",
+      "data_sha256": "e4e94032e67332fa57914e44d1f211390ae989c7a948787e064d02a7ce8dd89f",
+      "expected_from_original_code": {
+        "x_zero_based": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "y": [
+          2.9058082356393586,
+          1.3333453255549426,
+          1.2574420922232572,
+          1.2893658529720986,
+          1.3120790181141269,
+          1.3180898377051993,
+          1.3246252030799504,
+          1.3163343849607072,
+          1.3018427261681302,
+          1.3088966832613251,
+          1.311543333943008,
+          1.311901852648316,
+          1.31102966853515,
+          1.3108739974608727,
+          1.3178656049451616,
+          1.3181873863014422
+        ],
+        "chosen_exponent": 15,
+        "chosen_y": 1.311543333943008
+      },
+      "best_size_annotation": {
+        "text": "The best size",
+        "font_family": "Arial",
+        "font_size_pt": 34.0,
+        "font_weight": "bold",
+        "offset_points": [
+          -2.7,
+          29.4
+        ]
+      }
+    },
+    {
+      "name": "Aircraft",
+      "d": 55,
+      "data_file": "../../../Aircraft/Learning/PT-convergence.npy",
+      "start_index": 2,
+      "chosen_exponent": 15,
+      "color": "#ED8828",
+      "metric": "sum_total_indices",
+      "source_path": "Aircraft/Learning/Monte Carlo sample convergence curve.py",
+      "source_sha256": "71a75faaf4b8dddf7539c03444c1db2225df2d421f81a2116689a0fda90a6001",
+      "data_sha256": "1a181d39b257edb7bdc9d8b8e8bd11542710d0b1e79f5b6c8eefd748013c6d8c",
+      "expected_from_original_code": {
+        "x_zero_based": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "y": [
+          4.619052616086029,
+          1.6120670508380814,
+          1.6379851032519597,
+          1.4753788830656966,
+          1.2760097123231249,
+          1.1956758264941372,
+          1.239394227095805,
+          1.215534502417236,
+          1.2357956598331687,
+          1.2166544018863414,
+          1.22322523445339,
+          1.2279790821425973,
+          1.1934896328010658,
+          1.1975262841294125,
+          1.198529907248776,
+          1.1982518378387488,
+          1.1983368687080964,
+          1.198379317969291
+        ],
+        "chosen_exponent": 15,
+        "chosen_y": 1.1934896328010658
+      },
+      "best_size_annotation": {
+        "text": "The best size",
+        "font_family": "Arial",
+        "font_size_pt": 34.0,
+        "font_weight": "bold",
+        "offset_points": [
+          -2.7,
+          31.1
+        ]
+      }
+    },
+    {
+      "name": "Corridor",
+      "d": 60,
+      "data_file": "../../../Corridor/Learning/PT-convergence.npy",
+      "start_index": 4,
+      "chosen_exponent": 12,
+      "color": "#4C9F89",
+      "metric": "sum_total_indices",
+      "source_path": "Corridor/Learning/Monte Carlo sample convergence curve.py",
+      "source_sha256": "20b8206998bbe8c0319596c6df48e029d30d94235bf2cf3818cd26a48716e34f",
+      "data_sha256": "4a71c7a3d7baa608b47f742d7ebeb9ab776bba7dc24e98934a632f2c3acf5186",
+      "expected_from_original_code": {
+        "x_zero_based": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "y": [
+          2.3155256083339326,
+          1.4694733944270324,
+          1.3398777378526863,
+          1.2444442866251286,
+          1.2260274223747514,
+          1.2090600248634373,
+          1.2048652310618835,
+          1.212361267032061,
+          1.210327225511642,
+          1.2142030602811644,
+          1.2184301293067905,
+          1.217833422295718,
+          1.2177483017673882,
+          1.217792879734399,
+          1.2177854605431657,
+          1.217957527914787
+        ],
+        "chosen_exponent": 12,
+        "chosen_y": 1.212361267032061
+      },
+      "best_size_annotation": {
+        "text": "The best size",
+        "font_family": "Arial",
+        "font_size_pt": 34.0,
+        "font_weight": "bold",
+        "offset_points": [
+          -2.5,
+          29.3
+        ]
+      }
+    },
+    {
+      "name": "WFG3",
+      "d": 100,
+      "data_file": "../../../WFG3/Learning/PT-convergence.npy",
+      "start_index": 4,
+      "chosen_exponent": 14,
+      "color": "#4A8EBB",
+      "metric": "WMAPE",
+      "source_path": "WFG3/Learning/Monte Carlo sample convergence curve.py",
+      "source_sha256": "fee6ba6ff8d4f47af00623f5fe173ce14585f459a6e798ceb203c96a87cf0ebc",
+      "data_sha256": "d5b9e19013b9b84d4e3a0ef8a1a7f05395a6c9a2d7efa559a9bff00add7014a3",
+      "expected_from_original_code": {
+        "x_zero_based": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "y": [
+          0.47446484378674336,
+          0.3273082705232366,
+          0.3076777590905698,
+          0.2870908784984488,
+          0.266012337496395,
+          0.2790721742245957,
+          0.2886573623129217,
+          0.29113985119087343,
+          0.2900289635249901,
+          0.2934781361900818,
+          0.2922061749694416,
+          0.2927041286507209,
+          0.2925361859064565,
+          0.29236031863320977,
+          0.29214752478295053,
+          0.2918339361581681
+        ],
+        "chosen_exponent": 14,
+        "chosen_y": 0.2934781361900818
+      },
+      "reference_file": "../../../WFG3/Learning/Real_PT-WFG3.npy",
+      "best_size_annotation": {
+        "text": "The best size",
+        "font_family": "Arial",
+        "font_size_pt": 34.0,
+        "font_weight": "bold",
+        "offset_points": [
+          -4.2,
+          29.7
+        ]
+      }
+    }
+  ]
+}

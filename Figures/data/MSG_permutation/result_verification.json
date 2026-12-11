@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "checked_fits": 6006,
+  "original_predictions_recomputed": true,
+  "permutation_indexes_verified": true,
+  "all_test_sets_first1000": true,
+  "compact_data": "Lossless stored statistics only; full prediction arrays retained on Dell.",
+  "return_archive_and_all_files_SHA256": "PASS: 21 files",
+  "source_postcheck": {
+    "status": "PASS",
+    "frozen_inputs_checked": 16,
+    "deployment_and_runtime_unchanged": true
+  },
+  "all_six_test_sets_original_first1000": true,
+  "remote_and_local_primary_scores_and_P_values_agree": true,
+  "all_histograms_include_1000_scores": true,
+  "figure_QA": {
+    "alignment": "PASS",
+    "minimum_PDF_font_pt": 6.3,
+    "collision_audit": "PASS: 0 fail, 0 warn",
+    "visual_review": "Complete six-panel figure and individual panels inspected; labels, curves and observed markers legible.",
+    "static_preflight": "19 PASS, 0 FAIL; warnings reviewed: PNG preview without TIFF; permutation distributions, not seed uncertainty, are plotted."
+  },
+  "training_service_terminal": "inactive/dead, MainPID=0; exit_code=0"
+}

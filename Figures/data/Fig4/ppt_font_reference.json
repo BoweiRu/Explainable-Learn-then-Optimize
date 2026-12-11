@@ -1,0 +1,107 @@
+{
+  "reference_pptx": "Fig. 4 PowerPoint layout",
+  "reference_sha256": "43cb46aad11a4d366dc33d2187af501e72f8ebbdd433d3f38cd108ab66576c08",
+  "slide": 2,
+  "source_font_sizes_pt": {
+    "a": [
+      24.0
+    ],
+    "a1": [
+      20.0
+    ],
+    "Representative": [
+      19.0
+    ],
+    "Cluster results": [
+      19.0
+    ],
+    "Label 3: 6": [
+      16.0
+    ],
+    "Label 2: 7, 3": [
+      16.0
+    ],
+    "Label 1: 4, 1": [
+      16.0
+    ],
+    "Label 0:": [
+      16.0
+    ],
+    "Label 2: 1": [
+      16.0
+    ],
+    "Label 1: 3": [
+      16.0
+    ],
+    "Label 3: 4": [
+      16.0
+    ],
+    "Label 2: 8, 2, 22": [
+      16.0
+    ],
+    "Label 1: 5, 7, 3, 26, 1": [
+      16.0
+    ],
+    "Label 2: 9,": [
+      16.0
+    ],
+    "Label 1: 47, 45, 10": [
+      16.0
+    ],
+    "Label 3: 1": [
+      16.0
+    ],
+    "Label 2: 2, 3": [
+      16.0
+    ],
+    "Label 1: 4": [
+      16.0
+    ]
+  },
+  "sensitivity_svg_scale_samples": [
+    {
+      "media": "ppt/media/image6.svg",
+      "svg_viewbox_width": 1144.41,
+      "ppt_width_pt": 479.92165354330706,
+      "scale": 0.41936163922309927
+    },
+    {
+      "media": "ppt/media/image4.svg",
+      "svg_viewbox_width": 1144.37,
+      "ppt_width_pt": 479.92165354330706,
+      "scale": 0.41937629747660904
+    },
+    {
+      "media": "ppt/media/image32.svg",
+      "svg_viewbox_width": 1144.406719,
+      "ppt_width_pt": 480.2,
+      "scale": 0.41960606489588426
+    },
+    {
+      "media": "ppt/media/image34.svg",
+      "svg_viewbox_width": 1144.406719,
+      "ppt_width_pt": 480.2,
+      "scale": 0.41960606489588426
+    },
+    {
+      "media": "ppt/media/image36.svg",
+      "svg_viewbox_width": 1144.373906,
+      "ppt_width_pt": 480.2,
+      "scale": 0.41961809639514797
+    },
+    {
+      "media": "ppt/media/image2.svg",
+      "svg_viewbox_width": 1144.373906,
+      "ppt_width_pt": 480.2,
+      "scale": 0.41961809639514797
+    }
+  ],
+  "median_ppt_scale": 0.41960606489588426,
+  "drawing_font_sizes_pt": {
+    "system": 57.19650407330279,
+    "subpanel": 47.663753394419,
+    "annotation_heading": 45.28056572469804,
+    "annotation_body": 38.131002715535196
+  },
+  "note": "Source SVG axis labels are 35 pt and tick labels 30 pt before PPT picture scaling. The current 35/30 pt axes are preserved. System name and dimension adopt the system-letter size because the legacy PPT has no system-name title. Cluster positions remain v013."
+}
